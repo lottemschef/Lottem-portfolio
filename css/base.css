@@ -331,6 +331,12 @@ h1, h2, h3 { font-weight: 800; line-height: 1.05; text-wrap: balance; }
 
 .prose + .prose { margin-block-start: var(--sp-4); }
 
+/* The line that says where a set of photographs was taken. Smaller than the
+   paragraph it follows and in the same dim ink, so it reads as a note about
+   the work rather than another sentence of it. */
+.prose--credit { font-size: var(--t-small); }
+.prose + .prose--credit { margin-block-start: var(--sp-3); }
+
 
 /* ==========================================================================
    accessibility

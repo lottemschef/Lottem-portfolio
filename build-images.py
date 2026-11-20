@@ -30,6 +30,7 @@ SIZES_FOR = {
     'footer-portrait': '(min-width: 52rem) 40vw, 94vw',
     'proposals-featured': '(min-width: 46rem) 46vw, 94vw',
     'productions-featured': '(min-width: 46rem) 46vw, 94vw',
+    'conference': '(min-width: 82rem) 26rem, (min-width: 46rem) 44vw, 88vw',
     'launches-featured': '(min-width: 46rem) 46vw, 94vw',
     'aerial-featured': '(min-width: 46rem) 46vw, 94vw',
     'concerts-featured': '(min-width: 46rem) 46vw, 94vw',

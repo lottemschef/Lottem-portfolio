@@ -597,6 +597,34 @@
               </div>
             </div>
 
+            <!-- Conferences. Its own .block, which is also what scopes the
+                 viewer: next and previous run through these four photographs
+                 and stop there, because initLightbox groups by the nearest
+                 block. The four frames are the same two pairs as the films
+                 above, so the gutter, the margins and the 2px corner are not
+                 matched by hand, they are the same rules. All four are 3:2, so
+                 the two columns come out at one height with nothing cropped
+                 and no gap to fill. -->
+            <article class="block" aria-labelledby="conference-h">
+              <div class="block__head reveal">
+                <h3 id="conference-h" class="subhead" data-i18n="cat.conference">Conference Photography</h3>
+                <div>
+                  <p class="prose" data-i18n="story.conference">The energy in the room, and the work behind it.</p>
+                  <p class="prose prose--credit" data-i18n="credit.conference">Photographed at the Gynecology Conference, Ben-Gurion University.</p>
+                </div>
+              </div>
+
+              <div class="pair reveal">
+                <figure class="frame"><x-photo name="conference-01" altkey="alt.conference" sizes="(min-width: 82rem) 26rem, (min-width: 46rem) 44vw, 88vw"></figure>
+                <figure class="frame"><x-photo name="conference-02" altkey="alt.conference" sizes="(min-width: 82rem) 26rem, (min-width: 46rem) 44vw, 88vw"></figure>
+              </div>
+
+              <div class="pair reveal">
+                <figure class="frame"><x-photo name="conference-03" altkey="alt.conference" sizes="(min-width: 82rem) 26rem, (min-width: 46rem) 44vw, 88vw"></figure>
+                <figure class="frame"><x-photo name="conference-04" altkey="alt.conference" sizes="(min-width: 82rem) 26rem, (min-width: 46rem) 44vw, 88vw"></figure>
+              </div>
+            </article>
+
           </div>
         </div>
       </section>
